@@ -1,0 +1,11 @@
+#topHeader {
+    background-color:brown;
+    font-size: 3em;
+    color: white;
+}
+.movieTitle {
+    font-size: 2em;
+    color: brown;
+    border: 1px solid brown;
+    padding-left: 8px;
+}
